@@ -1,0 +1,18 @@
+<form class="form-card" id="contact-form" data-enquiry data-endpoint="https://formsubmit.co/ajax/{{email}}" data-fallback="{{email}}" action="https://formsubmit.co/{{email}}" method="POST">
+  <input type="hidden" name="_subject" value="New message from the website">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="_next" value="https://dabbleandmingle.com/thank-you.html">
+  <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <div class="form-grid">
+    <div class="field"><label for="name">Your name</label><input type="text" id="name" name="name" required autocomplete="name"></div>
+    <div class="field"><label for="email">Email</label><input type="email" id="email" name="email" required autocomplete="email"></div>
+    <div class="field full"><label for="topic">What is it about?</label><select id="topic" name="topic" required><option value="">Please choose</option><option>A question about a product or order</option><option>Group celebration</option><option>Corporate experience</option><option>Something else</option></select></div>
+    <div class="field full"><label for="message">Message</label><textarea id="message" name="message" required placeholder="How can we help?"></textarea></div>
+  </div>
+  <div class="form-foot">
+    <small>We will only use your details to reply to your message.</small>
+    <button type="submit" class="btn btn-primary">Send message</button>
+  </div>
+  <div class="form-status" role="status" aria-live="polite"></div>
+</form>

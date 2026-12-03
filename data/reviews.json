@@ -1,0 +1,29 @@
+{
+  "_help": "Real reviews copied from Etsy. Newest first. Do not edit the wording. Add new ones at the top.",
+  "reviews": [
+    {
+      "name": "Helen",
+      "date": "24 November 2026",
+      "item": "Halloween Pumpkin Painting Kit",
+      "text": "Such a fun idea."
+    },
+    {
+      "name": "Pippa",
+      "date": "18 November 2026",
+      "item": "Sip & Paint Night Kit",
+      "text": "We had lots of fun doing this as a family fun night. Would do again."
+    },
+    {
+      "name": "Ria",
+      "date": "7 November 2026",
+      "item": "Christmas Bauble Painting Kit",
+      "text": "Can't wait to do as a family."
+    },
+    {
+      "name": "Hannah",
+      "date": "17 September 2026",
+      "item": "Sip & Paint Night Kit",
+      "text": "Excellent communication and lovely gift item"
+    }
+  ]
+}

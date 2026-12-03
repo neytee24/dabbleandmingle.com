@@ -1,0 +1,25 @@
+<form class="form-card" id="enquire" data-enquiry data-endpoint="https://formsubmit.co/ajax/{{email}}" data-fallback="{{email}}" action="https://formsubmit.co/{{email}}" method="POST">
+  <input type="hidden" name="_subject" value="New corporate enquiry (website)">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="_next" value="https://dabbleandmingle.com/thank-you.html">
+  <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <div class="form-grid">
+    <div class="field"><label for="name">Your name</label><input type="text" id="name" name="name" required autocomplete="name"></div>
+    <div class="field"><label for="company">Business name</label><input type="text" id="company" name="company" required autocomplete="organization"></div>
+    <div class="field"><label for="email">Email</label><input type="email" id="email" name="email" required autocomplete="email"></div>
+    <div class="field"><label for="event_type">Event or occasion</label><select id="event_type" name="event_type" required><option value="">Please choose</option><option>Team building</option><option>Office event</option><option>Employee appreciation</option><option>Corporate Christmas experience</option><option>Client gifting</option><option>Remote or hybrid team</option><option>Bespoke group order</option><option>Not sure yet</option></select></div>
+    <div class="field"><label for="participants">Approximate number of participants</label><input type="number" id="participants" name="participants" required min="1" inputmode="numeric"></div>
+    <div class="field"><label for="event_date">Event date <span class="opt">(optional)</span></label><input type="date" id="event_date" name="event_date"></div>
+    <div class="field"><label for="location">Location</label><input type="text" id="location" name="location" placeholder="Town or city"></div>
+    <div class="field"><label for="budget">Approximate budget <span class="opt">(optional)</span></label><select id="budget" name="budget"><option value="">Please choose</option><option>Under £250</option><option>£250 to £500</option><option>£500 to £1,000</option><option>£1,000 to £2,500</option><option>£2,500 or more</option><option>Not sure yet</option></select></div>
+    <div class="field full"><label for="delivery">Delivery requirements <span class="opt">(optional)</span></label><textarea id="delivery" name="delivery" placeholder="For example, one address or several, and any delivery deadlines"></textarea></div>
+    <div class="field full"><label for="branding">Personalisation or branding <span class="opt">(optional)</span></label><textarea id="branding" name="branding" placeholder="Any personalised cards or branded touches you have in mind"></textarea></div>
+    <div class="field full"><label for="details">Additional information <span class="opt">(optional)</span></label><textarea id="details" name="details"></textarea></div>
+  </div>
+  <div class="form-foot">
+    <small>We will only use your details to reply to your enquiry. See our <a href="privacy.html">privacy policy</a>.</small>
+    <button type="submit" class="btn btn-primary">Send my enquiry</button>
+  </div>
+  <div class="form-status" role="status" aria-live="polite"></div>
+</form>

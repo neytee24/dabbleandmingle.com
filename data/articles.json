@@ -1,0 +1,4 @@
+{
+  "_help": "Add one entry per article, newest first, then add its body as src/articles/<slug>.html and run: python3 build.py. See src/articles/README.txt. status: published | draft (draft is built but hidden, not listed and not in the sitemap). category: hen-parties | creative-nights-in | craft-diy | corporate. featured: true shows it in the large featured slot (use for one article). related: optional list of slugs; if empty, other articles in the same category are shown.",
+  "articles": []
+}

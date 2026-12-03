@@ -1,0 +1,165 @@
+{
+  "_help": "Edit products here, then run: python3 build.py   (or ask Claude to). status: live | coming-soon | hidden. featured = shows on the homepage. price: number as text, or null if not set yet.",
+  "etsyShop": "https://www.etsy.com/uk/shop/DabbleandMingle",
+  "etsyReviews": "https://www.etsy.com/uk/shop/DabbleandMingle#reviews",
+  "tiktok": "https://www.tiktok.com/@dabbleandmingle",
+  "email": "hello@dabbleandmingle.com",
+  "products": [
+    {
+      "id": "sip-and-paint-night",
+      "name": "Sip & Paint Night",
+      "status": "live",
+      "featured": true,
+      "tag": "Most loved",
+      "short": "An evening of wine, colour and easy conversation. Canvases, easels and everything else are in the box. You bring the drinks and the people.",
+      "contents": [
+        "Canvas, mini easel, palette, pencil and brushes each",
+        "Acrylic paints, table cover, water cups and setup guide",
+        "FREE Mingle Cards with conversation prompts",
+        "Paint your own photo using our inspiration guides, or choose a custom photo option"
+      ],
+      "price": "42.99",
+      "sizes": "Kits for 4, 6 or 8",
+      "url": "https://www.etsy.com/uk/listing/4553256134/sip-paint-night-kit-painting-experience",
+      "image": "images/sip-and-paint-night-kit.webp",
+      "width": 1200,
+      "height": 1000,
+      "focus": "50% 50%",
+      "alt": "Everything in the Sip & Paint Night box laid out: kraft box, palettes, brushes, pencils, acrylic paints and the Artist Kit bag",
+      "involves": "Everyone paints their own canvas side by side, using the inspiration guides in the box or a photo of their own. Pour something nice, scan the playlist and chat as you go.",
+      "suits": "[[TODO: who it suits, e.g. adults, ages, experience level]]",
+      "duration": "[[TODO: approximate duration]]",
+      "groupText": "Kits for 4, 6 or 8 guests"
+    },
+    {
+      "id": "christmas-bauble-painting",
+      "name": "Christmas Bauble Painting",
+      "status": "live",
+      "featured": true,
+      "tag": "Seasonal. New",
+      "short": "The same easy evening, dressed for the festive season. Everyone paints their own bauble, then hangs it on the tree.",
+      "contents": [
+        "Matte white baubles with gold caps, ready to paint",
+        "Acrylic paints, palette and brushes in The Artist Kit pouch",
+        "FREE Mingle Cards with conversation prompts",
+        "Inspiration card with a Christmas bauble board to scan"
+      ],
+      "price": "42.99",
+      "sizes": "Kits for 2, 3, 4, 6 or 8",
+      "url": "https://www.etsy.com/uk/listing/4595140659/christmas-bauble-painting-kit-diy-sip",
+      "image": "images/christmas-bauble-painting-kit.webp",
+      "width": 900,
+      "height": 1075,
+      "focus": "50% 58%",
+      "alt": "Christmas bauble painting kit open to show white baubles, acrylic paints, palette, brushes and Mingle Cards",
+      "involves": "Each guest paints their own white bauble with the acrylic paints and brushes provided, using the inspiration card for ideas.",
+      "suits": "[[TODO: who it suits, e.g. adults, families, ages]]",
+      "duration": "[[TODO: approximate duration]]",
+      "groupText": "Kits for 2, 3, 4, 6 or 8 guests"
+    },
+    {
+      "id": "botanical-lantern-night",
+      "name": "Botanical Lantern Night",
+      "status": "coming-soon",
+      "featured": true,
+      "tag": "Coming soon",
+      "short": "Create, connect, illuminate. Press real flowers onto a glass jar and finish it with a glowing tealight. Artistic talent optional.",
+      "contents": [
+        "Glass jar and real pressed flowers each",
+        "Glue, brush and tweezers",
+        "Jute rope and an LED tealight to finish",
+        "FREE Mingle Cards and a playlist to scan",
+        "Around 60 to 90 minutes of making"
+      ],
+      "price": null,
+      "sizes": "",
+      "url": "",
+      "image": "images/botanical-lantern-night.webp",
+      "width": 1000,
+      "height": 438,
+      "focus": "50% 40%",
+      "alt": "Glass jar lanterns decorated with real pressed flowers and glowing tealights",
+      "involves": "Each guest presses real flowers onto their own glass jar with glue, then finishes it with jute rope and an LED tealight.",
+      "suits": "[[TODO: who it suits, e.g. adults, beginners]]",
+      "duration": "Around 60 to 90 minutes",
+      "groupText": "[[TODO: group sizes]]"
+    },
+    {
+      "id": "halloween-pumpkin-painting",
+      "name": "Halloween Pumpkin Painting",
+      "status": "live",
+      "featured": false,
+      "tag": "Seasonal. Low stock",
+      "short": "The same easy evening, with an autumn twist. Everyone paints their own decorative pumpkin.",
+      "contents": [
+        "13cm ceramic pumpkin each, ready to paint",
+        "Acrylic paints in a range of colours",
+        "Brushes, pencils and palettes for every guest",
+        "Table cover, water cups and setup guide",
+        "FREE Mingle conversation prompts",
+        "Inspiration card for pumpkin designs"
+      ],
+      "price": "42.99",
+      "sizes": "Kits for 2, 4, 6 or 8",
+      "url": "https://www.etsy.com/uk/listing/4564964076/halloween-pumpkin-painting-for-groups",
+      "image": "images/halloween-pumpkin-painting-kit.webp",
+      "width": 900,
+      "height": 1125,
+      "focus": "50% 45%",
+      "alt": "Six hand-painted pumpkins with ghosts, bats, jack-o-lanterns, flowers and a gold moon design",
+      "involves": "Each guest paints their own 13cm ceramic pumpkin using the acrylic paints, brushes and palettes provided.",
+      "suits": "[[TODO: who it suits, e.g. adults, families, ages]]",
+      "duration": "[[TODO: approximate duration]]",
+      "groupText": "Kits for 2, 4, 6 or 8 guests"
+    },
+    {
+      "id": "rangoli-night",
+      "name": "Rangoli Night",
+      "status": "coming-soon",
+      "featured": false,
+      "tag": "Coming soon",
+      "short": "A calm, meditative evening inspired by the art of rangoli. Fill wooden mandalas with coloured sand by candlelight. Perfect for Diwali, or any night that calls for a bit of colour.",
+      "contents": [
+        "Large wooden mandala board and candle tealight each",
+        "Coloured sand in a range of shades, and golden gems",
+        "Sand and gem application tools each",
+        "FREE Mingle conversation cards",
+        "Table cover, setup guide and Diwali playlist"
+      ],
+      "price": null,
+      "sizes": "",
+      "url": "",
+      "image": "images/rangoli-night-mandala.webp",
+      "width": 1100,
+      "height": 1100,
+      "focus": "50% 50%",
+      "alt": "A finished rangoli mandala board in jewel colours with a lit tealight at its centre",
+      "involves": "Each guest fills their own wooden mandala board with coloured sand and golden gems, then lights the tealight at its centre.",
+      "suits": "[[TODO: who it suits, e.g. adults, families, ages]]",
+      "duration": "[[TODO: approximate duration]]",
+      "groupText": "[[TODO: group sizes]]"
+    }
+  ],
+  "groupSizes": [
+    {
+      "guests": 8,
+      "price": null
+    },
+    {
+      "guests": 10,
+      "price": null
+    },
+    {
+      "guests": 12,
+      "price": null
+    },
+    {
+      "guests": 16,
+      "price": null
+    },
+    {
+      "guests": 20,
+      "price": null
+    }
+  ]
+}

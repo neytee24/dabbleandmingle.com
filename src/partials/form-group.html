@@ -1,0 +1,21 @@
+<form class="form-card" id="enquire" data-enquiry data-endpoint="https://formsubmit.co/ajax/{{email}}" data-fallback="{{email}}" action="https://formsubmit.co/{{email}}" method="POST">
+  <input type="hidden" name="_subject" value="New group celebration enquiry (website)">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="_next" value="https://dabbleandmingle.com/thank-you.html">
+  <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <div class="form-grid">
+    <div class="field"><label for="name">Your name</label><input type="text" id="name" name="name" required autocomplete="name"></div>
+    <div class="field"><label for="email">Email</label><input type="email" id="email" name="email" required autocomplete="email"></div>
+    <div class="field"><label for="celebration">Type of celebration</label><select id="celebration" name="celebration" required><option value="">Please choose</option><option>Hen party</option><option>Birthday</option><option>Baby shower</option><option>Girls' weekend</option><option>Private celebration</option><option>Something else</option></select></div>
+    <div class="field"><label for="event_date">Event date <span class="opt">(optional)</span></label><input type="date" id="event_date" name="event_date"></div>
+    <div class="field"><label for="guests">Number of guests</label><input type="number" id="guests" name="guests" required min="1" inputmode="numeric"></div>
+    <div class="field"><label for="activity">Preferred activity</label><select id="activity" name="activity"><option value="">Please choose</option>{{activity_options}}</select></div>
+    <div class="field full"><label for="details">Additional details <span class="opt">(optional)</span></label><textarea id="details" name="details" placeholder="Tell us about your plans, any themes or colours, personal touches, delivery date..."></textarea></div>
+  </div>
+  <div class="form-foot">
+    <small>We will only use your details to reply to your enquiry. See our <a href="privacy.html">privacy policy</a>.</small>
+    <button type="submit" class="btn btn-primary">Request my group quote</button>
+  </div>
+  <div class="form-status" role="status" aria-live="polite"></div>
+</form>

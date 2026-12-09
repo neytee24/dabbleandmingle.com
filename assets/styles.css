@@ -350,3 +350,5 @@ section[id],form[id]{scroll-margin-top:84px}
 .card h3 a:hover{color:var(--terracotta-dark)}
 .card>a{display:block}
 .kit-table td .pp{display:block;font-size:13px;color:var(--cocoa-soft);margin-top:2px}
+.art-body figure.crop img{aspect-ratio:4/3;object-fit:cover}
+.art-body figcaption .credit,.art-body .photo-credit{display:block;font-size:12px;color:var(--cocoa-soft);opacity:.8;margin-top:2px}

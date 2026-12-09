@@ -1,4 +1,26 @@
 {
   "_help": "Add one entry per article, newest first, then add its body as src/articles/<slug>.html and run: python3 build.py. See src/articles/README.txt. status: published | draft (draft is built but hidden, not listed and not in the sitemap). category: hen-parties | creative-nights-in | craft-diy | corporate. featured: true shows it in the large featured slot (use for one article). related: optional list of slugs; if empty, other articles in the same category are shown.",
-  "articles": []
+  "articles": [
+    {
+      "slug": "baby-shower-activities-not-games",
+      "title": "15 Baby Shower Activities That Aren't Games",
+      "description": "Baby shower activities that aren't games: drop-in stations, creative keepsakes and practical ideas, plus tips for planning the afternoon.",
+      "intro": "Ideas to give guests something to make, write or share, without anyone being put on the spot.",
+      "category": "hen-parties",
+      "date": "2026-12-09",
+      "image": "images/baby-shower-pastel-table-setting.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": "A baby shower table set with pastel flowers, pink napkins and glassware",
+      "featured": true,
+      "status": "published",
+      "related": [],
+      "cta": {
+        "heading": "Planning a baby shower?",
+        "text": "Tell us about your guests and we will put together a creative package, with everything for every guest in one box.",
+        "label": "Plan a baby shower",
+        "href": "group-celebrations.html#enquire"
+      }
+    }
+  ]
 }

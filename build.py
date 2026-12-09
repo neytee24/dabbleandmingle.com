@@ -41,6 +41,10 @@ PAGES = [
      "Sip and Paint Kits & Craft Kits for Adults UK | Dabble & Mingle",
      "Sip and paint kits and craft kits for adults, with everything included for every guest. Sip & Paint Night, Christmas bauble painting and more.",
      True),
+    ("sip-and-paint-kit.html",
+     "Sip and Paint Kit for Adults UK | Dabble & Mingle",
+     "Our at-home sip and paint kit for 4, 6 or 8 guests, with a canvas, easel and brushes for everyone. From £42.99 with free UK delivery.",
+     True),
     ("group-celebrations.html",
      "Hen Party Craft Kits & Celebration Kits UK | Dabble & Mingle",
      "Hen party craft kits and sip and paint kits for birthdays, baby showers and girls' weekends. Everything for every guest, delivered ready to host.",
@@ -143,9 +147,15 @@ def card(p, page, detail):
     buy = ""
     if detail and p["status"] == "live":
         buy = '<p class="buy-note">Order through our Etsy shop. Choose your group size on the listing.</p>'
+    name = esc(p["name"])
+    more = ""
+    if p.get("page"):
+        media = f'<a href="{esc(p["page"])}" tabindex="-1" aria-hidden="true">{media}</a>'
+        name = f'<a href="{esc(p["page"])}">{name}</a>'
+        more = f'<p class="more-link"><a class="text-link" href="{esc(p["page"])}">See the full kit details</a></p>'
     return (f'<article class="card product">{media}<div class="card-body">'
-            f'<span class="tag">{esc(p["tag"])}</span><h3>{esc(p["name"])}</h3>'
-            f'<p>{esc(p["short"])}</p>{contents}{price_line(p)}{buy}{button(p, page)}</div></article>')
+            f'<span class="tag">{esc(p["tag"])}</span><h3>{name}</h3>'
+            f'<p>{esc(p["short"])}</p>{contents}{price_line(p)}{buy}{button(p, page)}{more}</div></article>')
 
 
 def cards(items, page, detail):
@@ -168,7 +178,9 @@ def reviews():
 def footer_products(page):
     out = []
     for p in PRODUCTS:
-        if p["status"] == "live" and p.get("url"):
+        if p["status"] == "live" and p.get("page"):
+            out.append(f'        <li><a href="{esc(p["page"])}">{esc(p["name"])}</a></li>')
+        elif p["status"] == "live" and p.get("url"):
             out.append(f'        <li><a href="{esc(p["url"])}" target="_blank" rel="noopener noreferrer">{esc(p["name"])}</a></li>')
         elif p["status"] == "coming-soon":
             out.append(f'        <li><a href="{home_link(page)}#newsletter">{esc(p["name"])} (coming soon)</a></li>')
@@ -334,6 +346,19 @@ def jsonld(page):
                 "offers": {"@type": "Offer", "url": p["url"], "priceCurrency": "GBP",
                            "price": p["price"], "availability": "https://schema.org/InStock"}}})
         graph.append({"@type": "ItemList", "itemListElement": items})
+    elif page == "sip-and-paint-kit.html":
+        p = next(x for x in PRODUCTS if x["id"] == "sip-and-paint-night")
+        graph += [{"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Shop Experiences", "item": SITE + "/shop.html"},
+            {"@type": "ListItem", "position": 3, "name": p["name"], "item": f"{SITE}/{page}"}]}, {
+            "@type": "Product", "name": "Sip & Paint Night Kit",
+            "description": "An at-home sip and paint kit for 4, 6 or 8 guests, with a canvas, mini easel, palette and brushes for everyone, plus paints, a table cover, Mingle Cards and a playlist.",
+            "image": [f'{SITE}/{p["image"]}', f"{SITE}/images/at-home-sip-and-paint-box.webp"],
+            "brand": {"@type": "Brand", "name": "Dabble & Mingle"},
+            "offers": {"@type": "AggregateOffer", "priceCurrency": "GBP", "lowPrice": "42.99",
+                       "highPrice": "76.99", "offerCount": 6, "availability": "https://schema.org/InStock",
+                       "url": p["url"]}}]
     elif page == "group-celebrations.html":
         graph += [breadcrumb("Group Celebrations", page), {
             "@type": "Service", "name": "Group celebration activity boxes",

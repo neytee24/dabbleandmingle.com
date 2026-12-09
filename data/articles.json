@@ -2,6 +2,30 @@
   "_help": "Add one entry per article, newest first, then add its body as src/articles/<slug>.html and run: python3 build.py. See src/articles/README.txt. status: published | draft (draft is built but hidden, not listed and not in the sitemap). category: hen-parties | creative-nights-in | craft-diy | corporate. featured: true shows it in the large featured slot (use for one article). related: optional list of slugs; if empty, other articles in the same category are shown.",
   "articles": [
     {
+      "slug": "craft-night-ideas-girls-night-in",
+      "title": "15 Craft Night Ideas for a Girls' Night In",
+      "description": "Craft night ideas for adults: painting, easy beginner crafts, cosy makes and seasonal ideas, plus tips for hosting a girls' night in at home.",
+      "intro": "Painting, beginner-friendly makes and seasonal ideas for an evening with friends, no artistic talent needed.",
+      "category": "creative-nights-in",
+      "date": "2026-12-09",
+      "image": "images/at-home-sip-and-paint-box.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": "An open Sip and Paint box on a candlelit table with paints, palette and easel",
+      "featured": false,
+      "status": "published",
+      "related": [
+        "hen-party-activities-at-home",
+        "baby-shower-activities-not-games"
+      ],
+      "cta": {
+        "heading": "Planning a craft night?",
+        "text": "Our kits have everything for every guest in one box. You bring the drinks and the people.",
+        "label": "Browse our kits",
+        "href": "shop.html"
+      }
+    },
+    {
       "slug": "hen-party-activities-at-home",
       "title": "Hen Party Activities at Home: 20 Ideas",
       "description": "Hen party activities at home: creative ideas, games that won't make anyone cringe, food, pampering and sample plans for a hen do at home.",

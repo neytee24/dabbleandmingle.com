@@ -325,3 +325,28 @@ section[id],form[id]{scroll-margin-top:84px}
 .art-cta .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}.art-cta h2{font-size:32px;margin-bottom:8px}
 .legal h2{font-size:30px;margin:36px 0 10px}.legal h3{font-size:22px;margin:22px 0 6px}
 @media (max-width:900px){.art-card.featured{flex-direction:column}.art-card.featured .card-media{height:260px;flex:none}.art-card.featured .card-body{padding:26px}}
+
+/* Kit pages */
+.kit-price{font-family:var(--serif);font-size:32px;line-height:1.1;margin:-8px 0 26px;color:var(--ivory)}
+.kit-price span{display:block;font-family:var(--sans);font-size:14px;letter-spacing:.04em;margin-top:6px;color:rgba(247,242,234,.86)}
+.kit-table{width:100%;max-width:640px;margin:0 auto 40px;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;font-size:16px}
+.kit-table th,.kit-table td{padding:16px 20px;text-align:center;border-bottom:1px solid var(--line)}
+.kit-table thead th{background:var(--ivory-deep);font-size:13px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--cocoa-soft)}
+.kit-table tbody th{font-family:var(--serif);font-size:24px;font-weight:500;color:var(--olive-dark)}
+.kit-table tbody tr:last-child th,.kit-table tbody tr:last-child td{border-bottom:0}
+.kit-options{max-width:860px;margin:0 auto}
+.kit-reviews{max-width:760px;margin:0 auto}
+.kit-reviews .rv{width:auto}
+.faq{max-width:760px;margin:0 auto}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;padding:20px 36px 20px 0;position:relative;font-family:var(--serif);font-size:23px;line-height:1.25}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';position:absolute;right:4px;top:18px;font-family:var(--sans);font-size:22px;color:var(--terracotta)}
+.faq details[open] summary::after{content:'\2212'}
+.faq details p{margin:0 0 22px;color:var(--cocoa-soft);font-size:16px;max-width:40em}
+.kit-cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.more-link{margin:14px 0 0;font-size:15px}
+.card h3 a{color:inherit;text-decoration:none}
+.card h3 a:hover{color:var(--terracotta-dark)}
+.card>a{display:block}
+.kit-table td .pp{display:block;font-size:13px;color:var(--cocoa-soft);margin-top:2px}
